@@ -1,0 +1,12 @@
+name: "AirPlay Direct"
+version: "1.0.0"
+slug: "airplay_direct"
+description: "Czysty odbiornik AirPlay korzystajacy z systemowego mDNS HAOS"
+arch:
+  - amd64
+  - aarch64
+host_network: true
+host_dbus: true
+audio: true
+startup: application
+boot: auto
