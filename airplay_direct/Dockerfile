@@ -1,3 +1,0 @@
-FROM alpine:3.19
-RUN apk add --no-cache shairport-sync python3 py3-zeroconf
-CMD ["sh", "-c", "python3 -c \"import socket, time; from zeroconf import ServiceInfo, Zeroconf; zc = Zeroconf(); info = ServiceInfo('_raop._tcp.local.', '5E6B7F0D1234@Glosniki Kuba._raop._tcp.local.', addresses=[socket.inet_aton('192.168.0.50')], port=5000, properties={'txtvers':'1','ch':'2','cn':'0,1','ek':'1','et':'0,1','md':'0,1,2','pw':'false','sm':'false','sr':'44100','ss':'16','tp':'UDP','vn':'65537','vs':'220.68','am':'ShairportSync'}); zc.register_service(info); time.sleep(99999999)\" & exec shairport-sync -v -m stdout -a 'Glosniki Kuba' -o pa"]
