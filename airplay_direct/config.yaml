@@ -1,5 +1,5 @@
 name: "AirPlay Direct"
-version: "1.0.2"
+version: "1.0.3"
 slug: "airplay_direct"
 description: "Czysty odbiornik AirPlay"
 arch:
