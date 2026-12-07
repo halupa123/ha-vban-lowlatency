@@ -1,0 +1,11 @@
+name: "VBAN Low Latency"
+version: "1.0.0"
+slug: "vban_lowlatency"
+description: "Odbiornik VBAN o niskim opoznieniu"
+arch:
+  - amd64
+  - aarch64
+host_network: true
+audio: true
+startup: application
+boot: manual
