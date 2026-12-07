@@ -1,5 +1,5 @@
 name: "VBAN Low Latency"
-version: "1.0.4"
+version: "1.0.5"
 slug: "vban_lowlatency"
 description: "Odbiornik VBAN o niskim opoznieniu"
 arch:
